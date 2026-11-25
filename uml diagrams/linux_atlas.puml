@@ -1,0 +1,18 @@
+@startuml
+
+title Linux Atlas - Architecture
+
+rectangle "C++ Qt GUI" as GUI
+rectangle "Rust Engine" as Engine
+rectangle "Hardware Specifications" as Hardware
+rectangle "Packages" as Packages
+rectangle "Software Dev Tools" as Tools
+rectangle "Services" as Services
+
+GUI --> Engine : requests the system info
+Engine --> Hardware : gather hardware specifications
+Engine --> Packages : gather information about packages
+Engine --> Tools : gather information about software dev tools
+Engine --> Services : gather information linux services
+Engine --> GUI : display the system information back on the GUI
+@enduml

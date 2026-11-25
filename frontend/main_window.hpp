@@ -11,6 +11,8 @@
 #include <QStackedWidget>
 #include <QScrollBar>
 #include <QSplashscreen>
+#include <QCloseEvent>
+#include <QMessageBox>
 
 using namespace std;
 
@@ -23,11 +25,22 @@ class main_window::public QMainWindow{
         QWidget *middle_container;
         QStackedWidget *menu_pages;
         QScrollBar *scroll_bar;
-        QSplashscreen loading_screen;
+        QSplashscreen loading_screen;resize(1200, 800);
+        QMessageBox closing_screen;
+
+
+        Config config;
+
 
 
 
     public:
+        explicit main_window(const Config& config, QWidget *parent = nullptr);
+
+        void close_event(QCloseEvent *event) override;
+
+
+    private slots:
 
 
 
