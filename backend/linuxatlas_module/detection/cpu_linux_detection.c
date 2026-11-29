@@ -99,3 +99,9 @@ static void detect_ARM_chips(char *cpu_info, LA_CPU_Result *cpu, uint32_t cpu_im
 
 }
 
+//TODO - implement the following functions
+static const char *parse_cpu_info(){}
+static uint32_t get_cpu_frequency(){}
+static bool detect_cpu_frequency(){}
+static const char *detect_cpu_x86_64(){}
+static const char *detect_physical_cpu_cores(){}
