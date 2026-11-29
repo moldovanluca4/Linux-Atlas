@@ -17,6 +17,8 @@ typedef struct LA_CPU_Result{
 
     const char *micro_architecture;
 
+    uint16_t numa_nodes;
+
 
     uint32_t freq_base;
     uint32_t freq_max;
